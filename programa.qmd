@@ -13,7 +13,7 @@ Richard N. Stone (1913–1991)
 :::
 
 ::: {.objetivos-texto}
-Este curso tem dois objetivos desenvolvidos paralelamente: o primeiro, em nível mais elementar, é aproximar o aluno dos dados macroeconômicos, elucidando "de onde vêm" e "como são feitos", para os interpretar corretamente em debates econômicos; o segundo é preparar o discente para o componente de *Macroeconomia I*, introduzindo-o às ideias básicas de modelagem (e distinguindo, na prática, as relações *entre os dados* e as relações *de Teoria Macroeconômica*).
+Este curso tem dois objetivos desenvolvidos paralelamente: o primeiro é aprimorar a construção de argumentos com fundamentação microeconômica, de modo que o aluno distinga, em uma proposição, hipóteses, resultados e interpretações; o segundo é desenvolver um entendimento tripartite do "núcleo" básico da Teoria Microeconômica sobre escolhas individuais, transitando com naturalidade entre intuição, representação gráfica e formalismo algébrico.
 :::
 
 :::
@@ -22,27 +22,21 @@ Este curso tem dois objetivos desenvolvidos paralelamente: o primeiro, em nível
 
 ## Estrutura Programática
 
-::: {.callout-note collapse="true" appearance="simple" icon=false title="I. Sistema de Contas Nacionais"}
+::: {.callout-note collapse="true" appearance="simple" icon=false title="I. Preferência, Utilidade e Escolha"}
 
 ::: {.refs}
 
 ::: {.refs-col}
 [Referências Básicas]{.rotulo}
 
-- Paulani e Braga (2020) · Cap. 1, 2, 3, 4 e 5
-    - Livro-texto padrão do tópico.
-- Feijó e Ramos (2017) · Cap. 1, 2, 3, 4 e 8.
-    - Livro-texto alternativo, mas mais técnico.
+- x
 
 :::
 
 ::: {.refs-col}
 [Referências Suplementares]{.rotulo}
 
-- Stone (1986)
-    - "Aula" sobre a origem e desenho do SCN.
-- Perlman e Marietta (2005)
-    - Discussão da mudança de propósito do SCN ao londo do tempo.
+- x
 
 :::
 
@@ -51,29 +45,26 @@ Este curso tem dois objetivos desenvolvidos paralelamente: o primeiro, em nível
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-Origem histórica das contas nacionais; conceitos básicos da Contabilidade Social (agregado, identidade, fluxo e estoque); fluxo circular da renda; óticas do produto, valor adicionado e dupla contagem; identidade *versus* causalidade; outros agregados do Sistema de Contas Nacionais; identidades contábeis fundamentais; setores institucionais; introdução às Contas Econômicas Integradas; introdução ao "modelo Keynesiano simples"; contabilidade real *versus* nominal; deflator do produto; medidas derivadas do produto (PIB per capita e PIB PPC); aspectos práticos e limites da mensuração do produto; fontes de dados, cálculo e revisões das contas nacionais; Tabela de Recursos e Usos; Sistema de Contas Trimestrais; especificidades dos dados trimestrais e sazonalização; taxas de crescimento (contra período anterior, contra igual período do ano anterior, acumuladas; carrego estatístico); participação e contribuição setorial para o crescimento; IBC-Br.
+xxx
 :::
 
 :::
 
-::: {.callout-note collapse="true" appearance="simple" icon=false title="II.&nbsp;Balanço de Pagamentos"}
+::: {.callout-note collapse="true" appearance="simple" icon=false title="II.&nbsp;Teoria Clássica de Demanda"}
 
 ::: {.refs}
 
 ::: {.refs-col}
 [Referências Básicas]{.rotulo}
 
-- Paulani e Braga (2020) · Cap. 6
-- Feijó e Ramos (2017) · Cap. 5
-    - Cobertura similar, mas mais técnica, à de Paulani e Braga (2020).
+- x
 
 :::
 
 ::: {.refs-col}
 [Referências Suplementares]{.rotulo}
 
-- Iudícibus (2011) · Cap. 3
-    - Livro-texto de Contabilidade (aborda o Princípio das Partidas Dobradas formalmente).
+- x
 
 
 :::
@@ -83,28 +74,25 @@ Origem histórica das contas nacionais; conceitos básicos da Contabilidade Soci
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-Definição e princípios fundamentais do Balanço de Pagamentos (residência econômica e partida dobrada); fontes de dados, metodologia e revisões do Balanço de Pagamentos; estrutura do Balanço de Pagamentos (Conta Corrente, Conta de Capital e Conta Financeira); convenção de sinais e definição dos saldos; registro prático de operações; relações contábeis e articulação com o Sistema de Contas Nacionais (saldo em conta corrente e poupança externa); Posição de Investimento Internacional; implicações contábeis dos regimes cambiais na dinâmica de reservas; principais indicadores de vulnerabilidade; outras estatísticas do setor externo (fluxo cambial; balança comercial; termos de troca; índices de preço e quantum; e índice de abertura comercial).
+xxx
 :::
 
 :::
 
-::: {.callout-note collapse="true" appearance="simple" icon=false title="III.&nbsp;Sistema Monetário"}
+::: {.callout-note collapse="true" appearance="simple" icon=false title="III.&nbsp;Escolha sob Incerteza"}
 
 ::: {.refs}
 
 ::: {.refs-col}
 [Referências Básicas]{.rotulo}
 
-- Paulani e Braga (2020) · Cap. 7, 8 e 9
-- Feijó e Ramos (2017) · Cap. 6
-    - Cobertura similar, mas mais técnica, à de Paulani e Braga (2020).
+- x
 :::
 
 ::: {.refs-col}
 [Referências Suplementares]{.rotulo}
 
-- Assaf Neto (2018) · Cap. 2, 3 e 4
-- IMF (2016)
+- x
 :::
 
 :::
@@ -112,27 +100,26 @@ Definição e princípios fundamentais do Balanço de Pagamentos (residência ec
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-Definição funcional da moeda; definições preliminares (sistema emissor e público); instituições e instrumentos financeiros; definição dos agregados monetários; introdução às contas monetárias (balancetes do Banco Central e dos bancos comerciais); criação e destruição de meios de pagamento; funções do Banco Central e instrumentos clássicos de controle monetário (depósitos compulsórios, redesconto de liquidez e operações de mercado aberto); operacionalização da política monetária; modelo do multiplicador monetário; Teoria Quantitativa da Moeda.
+xxx
 :::
 
 :::
 
-::: {.callout-note collapse="true" appearance="simple" icon=false title="IV.&nbsp;Matriz Insumo-Produto"}
+::: {.callout-note collapse="true" appearance="simple" icon=false title="IV.&nbsp;Tecnplogia e Produção"}
 
 ::: {.refs}
 
 ::: {.refs-col}
 [Referências Básicas]{.rotulo}
 
-- Miller e Blair (2009), Cap. 1 e 2
+- x
 
 :::
 
 ::: {.refs-col}
 [Referências Suplementares]{.rotulo}
 
-- Feijó e Ramos (2017), Cap. 9, 10 e 11
-- IBGE (1997)
+- x
 :::
 
 :::
@@ -140,26 +127,26 @@ Definição funcional da moeda; definições preliminares (sistema emissor e pú
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-Estrutura dos dados de insumo-produto; articulação com a Tabela de Recursos e Usos; principais fontes de dados brasileiras e internacionais; notação e relações fundamentais do modelo de insumo-produto; matriz de coeficientes técnicos e matriz inversa de Leontief; pressupostos e limitações do modelo; análise de estática comparativa; invertibilidade e condições de Hawkins-Simon; aproximação por série de potências; modelo aberto *versus* fechado para as famílias; análise de multiplicadores; índices de ligação de Rasmussen-Hirschman; introdução à análise de insumo-produto ambiental.
+xxx
 :::
 
 :::
 
-::: {.callout-note collapse="true" appearance="simple" icon=false title="V.&nbsp;Indicadores do Mercado de Trabalho"}
+::: {.callout-note collapse="true" appearance="simple" icon=false title="V.&nbsp;Teoria Clássica de Oferta"}
 
 ::: {.refs}
 
 ::: {.refs-col}
 [Referências Básicas]{.rotulo}
 
-- A definir.
+- x
 
 :::
 
 ::: {.refs-col}
 [Referências Suplementares]{.rotulo}
 
-- A definir.
+- x
 :::
 
 :::
@@ -167,7 +154,7 @@ Estrutura dos dados de insumo-produto; articulação com a Tabela de Recursos e 
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-Conceitos da força de trabalho (população em idade de trabalhar, força de trabalho, ocupação, desocupação e desalento); métricas analíticas do mercado de trabalho (taxa de participação, taxa de desocupação e taxa composta de subutilização); pesquisa amostral contínua *versus* registros administrativos; indicadores de rendimento e custo do trabalho (rendimento médio real habitual *versus* efetivo e massa de rendimento real); modelo clássico do mercado de trabalho; desemprego medido *versus* desemprego involuntário; informalidade e desalento.
+xxx
 :::
 
 :::

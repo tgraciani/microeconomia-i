@@ -1,6 +1,6 @@
 # Dados que mudam a cada disciplina/semestre.
 # Uso nas páginas: {{< var email >}}
-disciplina: "Contabilidade Social"
+disciplina: "Microeconomia I"
 semestre: "2027/1"
 professor: "Prof. Thiago Graciani"
 email: "graciani.ufmt@gmail.com"

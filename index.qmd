@@ -1,10 +1,12 @@
 ---
 pagetitle: "Início"
-title: "Contabilidade Social"
+title: "Microeconomia I"
 lightbox: true
 ---
 
 Esta página é o veículo oficial de comunicação do componente curricular *{{< var disciplina >}}* ofertado em {{< var semestre >}} na Faculdade de Economia da UFMT (FE–UFMT). Para acompanhar os registros de frequência e notas, verifique o [Portal Acadêmico da UFMT](https://sistemas.ufmt.br/ufmt.portalsistemas).
+
+TODO: Atualizar links nos materiais.
 
 ## Avisos
 
