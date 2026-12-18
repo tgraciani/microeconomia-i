@@ -5,11 +5,11 @@ project:
 lang: pt
 
 website:
-  title: "Contabilidade Social"
+  title: "Microeconomia I"
   navbar:
     pinned: true
     logo: images/logo.svg
-    logo-alt: "Richard Stone"
+    logo-alt: "Gérard Debreu"
     left:
       - href: index.qmd
         text: Início
