@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Programa do Curso – Contabilidade Social</title>
+<title>Programa do Curso – Microeconomia I</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -75,6 +75,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -86,11 +115,11 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./images/logo.svg" alt="Richard Stone" class="navbar-logo light-content">
-    <img src="./images/logo.svg" alt="Richard Stone" class="navbar-logo dark-content">
+    <img src="./images/logo.svg" alt="Gérard Debreu" class="navbar-logo light-content">
+    <img src="./images/logo.svg" alt="Gérard Debreu" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Contabilidade Social</span>
+    <span class="navbar-title">Microeconomia I</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -157,11 +186,11 @@ ul.task-list li input[type="checkbox"] {
 <div class="objetivos-img">
 <p><img src="images/logo.svg" class="img-fluid" alt="Retrato de Richard Stone"></p>
 <div class="legenda">
-<p>Richard N. Stone (1913–1991)</p>
+<p>Gérard Debreu (1921–2004)</p>
 </div>
 </div>
 <div class="objetivos-texto">
-<p>Este curso tem dois objetivos desenvolvidos paralelamente: o primeiro é aprimorar a construção de argumentos com fundamentação microeconômica, de modo que o aluno distinga, em uma proposição, hipóteses, resultados e interpretações; o segundo é desenvolver um entendimento tripartite do “núcleo” básico da Teoria Microeconômica sobre escolhas individuais, transitando com naturalidade entre intuição, representação gráfica e formalismo algébrico.</p>
+<p>Este curso tem dois objetivos desenvolvidos paralelamente: o primeiro é aprimorar a sustentação de argumentos com fundamentação microeconômica, de modo que o aluno distinga, em uma proposição, hipóteses, resultados e interpretações particulares; o segundo é desenvolver um entendimento tripartite do “núcleo” clássico da Teoria Microeconômica sobre escolhas individuais, transitando com naturalidade entre intuição, representação gráfica e formalismo algébrico.</p>
 </div>
 </div>
 <section id="estrutura-programática" class="level2">
@@ -194,7 +223,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><span class="rotulo">Conteúdos</span></p>
 <div class="ementa">
-<p>xxx</p>
+<p>Problema da escolha individual (agente, conjunto de alternativas e escolha “racional”); conjunto de consumo e cestas de bens; relações de preferência (preferência fraca, preferência estrita e indiferença); axiomas de racionalidade (completude e transitividade); hipóteses adicionais sobre preferências (monotonicidade, continuidade, convexidade fraca e estrita); curvas de indiferença e suas propriedades; taxa marginal de substituição e sua interpretação; convexidade e sua interpretação; representação de preferências por uma função utilidade; ordinalidade e transformações monotônicas crescentes; Teorema de Representação de Debreu (1954); caso de preferências lexicográficas; utilidades marginais e sua relação com a taxa marginal de substituição; relação entre propriedades das preferências e da função (monotonicidade e quase-concavidade); estudo de funções utilidade usuais e suas preferências subjacentes (Cobb-Douglas, substitutos perfeitos, complementos perfeitos, quase-linear e CES); generalização para <span class="math inline">\(n\)</span> bens e serviços.</p>
 </div>
 </div>
 </div>
@@ -205,7 +234,7 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>II.&nbsp;Teoria Clássica de Demanda
+<span class="screen-reader-only">Nota</span>II.&nbsp;Teoria Clássica de Demanda Marshalliana
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -227,7 +256,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><span class="rotulo">Conteúdos</span></p>
 <div class="ementa">
-<p>xxx</p>
+<p>Formulação intuitiva do problema do consumidor; restrição orçamentária (representação gráfica e generalizações); formalização do problema do consumidor; representação gráfica da maximização de utilidade e condição de tangência; condições de Karush-Kuhn-Tucker; condições de suficiência e quase-concavidade; interpretação do multiplicador (utilidade marginal da renda); soluções de canto; resolução do problema do consumidor para funções utilidade usuais; generalização para <span class="math inline">\(n\)</span> bens e serviços; problemas de existência e unicidade da solução; função e curva de demanda marshalliana; Lei de Walras e propriedade de homogeneidade; exercícios de estática comparativa; efeitos de mudança de renda (bens normais e inferiores, curva renda-consumo e curva de Engel); efeitos de mudança de preço (curva preço-consumo; bens substitutos e complementos brutos); elasticidades (definições e propriedades); função utilidade indireta e suas propriedades.</p>
 </div>
 </div>
 </div>
@@ -238,7 +267,7 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>III.&nbsp;Escolha sob Incerteza
+<span class="screen-reader-only">Nota</span>III.&nbsp;Teoria Clássica de Demanda Hicksiana
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -260,7 +289,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><span class="rotulo">Conteúdos</span></p>
 <div class="ementa">
-<p>xxx</p>
+<p>Introdução à dualidade da otimização; problema de minimização de dispêndio (formulação e representação gráfica); função dispêndio e suas propriedades; função e curva de demanda compensada; homogeneidade e Lei da Demanda Compensada; lema de Shephard; relações de dualidade entre os problemas de maximização de utilidade e de minimização de dispêndio; identidade de Roy; equação de Slutsky; paradoxo de Giffen; bens substitutos e complementos líquidos; excedente do consumidor, variação compensadora e variação equivalente; axioma fraco da preferência revelada.</p>
 </div>
 </div>
 </div>
@@ -271,7 +300,7 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>IV.&nbsp;Tecnplogia e Produção
+<span class="screen-reader-only">Nota</span>IV.&nbsp;Escolha sob Incerteza
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -304,11 +333,44 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>V.&nbsp;Teoria Clássica de Oferta
+<span class="screen-reader-only">Nota</span>V.&nbsp;Tecnologia e Produção
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<div class="refs">
+<div class="refs-col">
+<p><span class="rotulo">Referências Básicas</span></p>
+<ul>
+<li>x</li>
+</ul>
+</div>
+<div class="refs-col">
+<p><span class="rotulo">Referências Suplementares</span></p>
+<ul>
+<li>x</li>
+</ul>
+</div>
+</div>
+<p><span class="rotulo">Conteúdos</span></p>
+<div class="ementa">
+<p>xxx</p>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>VI.&nbsp;Teoria Clássica de Oferta
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="refs">
 <div class="refs-col">
