@@ -1,0 +1,36 @@
+---
+title: "Cronograma"
+---
+
+Datas e conteúdos podem ser ajustados ao longo do semestre; eventuais mudanças serão comunicadas em sala de aula. As referências indicadas para leitura estão disponíveis na página de [Materiais](materiais.qmd). 
+
+
+::: {.callout-warning appearance="simple" icon=false}
+Por simplicidade, referências serão chamadas por um sistema de abreviações conforme a lista abaixo. As numerações indicadas referem-se às paginas da referência citada.
+
+- *PB*: Paulani e Braga (2020).
+- *FR*: Feijó e Ramos (2017)
+:::
+
+::: {.cronograma}
+
+| # | Data | Tópico | Conteúdo | Leitura |
+|------|---------|-----------------|------------------------------------------------|--------------------|
+| 1 | 01/03 | I. Sistema de Contas Nacionais | Origem histórica das contas nacionais; conceitos básicos da Contabilidade Social (agregado, identidade, fluxo e estoque); fluxo circular da renda; óticas do produto, valor adicionado e dupla contagem. | PB: Cap. 1, 2 |
+| 2 | ? | I. Sistema de Contas Nacionais | Identidade *versus* causalidade; identidades contábeis fundamentais; setores institucionais; introdução ao "modelo Keynesiano simples"; outros agregados do Sistema de Contas Nacionais; introdução às Contas Econômicas Integradas. | PB: 2--25, 32--68 |
+| 3 | ? | I. Sistema de Contas Nacionais | Contabilidade real *versus* nominal; deflator do produto; medidas derivadas do produto (PIB per capita e PIB PPC); aspectos práticos e limites da mensuração do produto; fontes de dados, cálculo e revisões das contas nacionais; Tabela de Recursos e Usos. | — |
+| 4 | ? | I. Sistema de Contas Nacionais | Sistema de Contas Trimestrais; especificidades dos dados trimestrais e sazonalização; taxas de crescimento (contra período anterior, contra igual período do ano anterior, acumuladas; carrego estatístico); participação e contribuição setorial para o crescimento; IBC-Br. | — |
+| $\text{P}_1$ | ? |  | Ver [Avaliação](avaliacao.qmd). | — |
+| 5 | ? | II. Balanço de Pagamentos | Definição e princípios fundamentais do Balanço de Pagamentos (residência econômica e partida dobrada); fontes de dados, metodologia e revisões do Balanço de Pagamentos; estrutura do Balanço de Pagamentos (Conta Corrente, Conta de Capital e Conta Financeira); convenção de sinais e definição dos saldos. | — |
+| 6 | ? | II. Balanço de Pagamentos | Registro prático de operações; relações contábeis e articulação com o Sistema de Contas Nacionais (saldo em conta corrente e poupança externa); Posição de Investimento Internacional; implicações contábeis dos regimes cambiais na dinâmica de reservas. | — |
+| 7 | ? | II. Balanço de Pagamentos<br>III. Sistema Monetário | **II:** principais indicadores de vulnerabilidade; outras estatísticas do setor externo (fluxo cambial; balança comercial; termos de troca; índices de preço e quantum; e índice de abertura comercial).<br>**III:** definição funcional da moeda; definições preliminares (sistema emissor e público); instituições e instrumentos financeiros; definição dos agregados monetários. | — |
+| 8 | ? | III. Sistema Monetário | Introdução às contas monetárias (balancetes do Banco Central e dos bancos comerciais); criação e destruição de meios de pagamento; funções do Banco Central e instrumentos clássicos de controle monetário (depósitos compulsórios, redesconto de liquidez e operações de mercado aberto). | — |
+| 9 | ? | III. Sistema Monetário | Operacionalização da política monetária; modelo do multiplicador monetário; Teoria Quantitativa da Moeda. | — |
+| $\text{P}_2$ | ? |  | Ver [Avaliação](avaliacao.qmd). | — |
+| 10 | ? | IV. Matriz Insumo-Produto | Estrutura dos dados de insumo-produto; articulação com a Tabela de Recursos e Usos; principais fontes de dados brasileiras e internacionais; notação e relações fundamentais do modelo de insumo-produto; matriz de coeficientes técnicos; pressupostos e limitações do modelo. | — |
+| 11 | ? | IV. Matriz Insumo-Produto | Matriz inversa de Leontief; análise de estática comparativa; invertibilidade e condições de Hawkins-Simon; aproximação por série de potências. | — |
+| 12 | ? | IV. Matriz Insumo-Produto<br>V. Indicadores do Mercado de Trabalho | **IV:** modelo aberto *versus* fechado para as famílias; análise de multiplicadores; índices de ligação de Rasmussen-Hirschman; introdução à análise de insumo-produto ambiental.<br>**V:** conceitos da força de trabalho (população em idade de trabalhar, força de trabalho, ocupação, desocupação e desalento); métricas analíticas do mercado de trabalho (taxa de participação, taxa de desocupação e taxa composta de subutilização); pesquisa amostral contínua *versus* registros administrativos. | — |
+| 13 | ? | V. Indicadores do Mercado de Trabalho | Indicadores de rendimento e custo do trabalho (rendimento médio real habitual *versus* efetivo e massa de rendimento real); modelo clássico do mercado de trabalho; desemprego medido *versus* desemprego involuntário; informalidade e desalento. | — |
+| $\text{P}_3$ | ? |  | Ver [Avaliação](avaliacao.qmd). | — |
+
+:::

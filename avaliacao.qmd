@@ -1,0 +1,74 @@
+---
+title: "Avaliação"
+---
+
+
+
+::: {.media-2col}
+
+::: {.media-texto}
+A avaliação é composta por três provas (prosaicamente denominadas $\text{P}_1$, $\text{P}_2$ e $\text{P}_3$). Todas as avaliações serão discursivas, não cumulativas e sem consulta. No mínimo, 80% da pontuação da prova será adaptada --- não necessariamente igual --- dos problemas nas listas de exercícios; o restante será vinculado a questões inéditas.
+:::
+
+::: {.media-formula}
+[Cálculo da Média Semestral]{.rotulo}
+
+$$
+\text{MS} \doteq \frac{\text{P}_1 + \text{P}_2 + \text{P}_3}{3}
+$$
+:::
+
+:::
+
+## Calendário
+
+::: {.callout-warning appearance="simple" icon=false}
+As datas das provas estão sujeitas a alteração. Fique atento a esta página e aos avisos dados em sala de aula.
+:::
+
+| Avaliação | Data | Peso |
+|:----------:|:----:|:----:|
+| $\text{P}_1$ | xx/xx/2027 | 1 |
+| $\text{P}_2$ | xx/xx/2027 | 1 |
+| $\text{P}_3$ | xx/xx/2027 | 1 |
+
+: {tbl-colwidths="[34,33,33]"}
+
+## Aprovação
+
+Será considerado aprovado o discente que obtiver média semestral igual ou superior a 5,0 e possuir, no mínimo, frequência de 75%. Não haverá prova final.
+
+## Recuperação
+
+Haverá no curso um mecanismo de recuperação. Em particular, a $\text{P}_2$ e a $\text{P}_3$ conterão questões *opcionais* visando à recuperação dos discentes que, na prova imediatamente anterior, obtiveram nota inferior a 5,0, mas igual ou superior a 2,5.
+
+::: {.callout-warning appearance="simple" icon=false}
+Alunos que faltarem à prova original ou tiverem obtido nota inferior a 2,5 não poderão se beneficiar das questões de recuperação.
+:::
+
+A depender do desempenho nestes problemas adicionais, a nota da prova anterior poderá ser "atualizada". Sendo $\text{P}_i$ a nota originalmente obtida na prova $i \in \{1,2\}$ e $r \in [0,1]$ a proporção da pontuação obtida nas questões adicionais na prova $i+1$, a nova nota considerada para a prova $i$ no cômputo da média semestral será $\text{P}_i'$, definida como:
+
+$$
+\text{P}_i' = \min \left(5;\ \text{P}_i + 3 \cdot r \right)
+$$
+
+Na prática, discentes com desempenho mais próximo de 5,0 na avaliação original precisarão de uma proporção menor da pontuação nas questões adicionais para chegar na nota de aprovação, qual seja, 5,0. Tal relação é ilustrada na tabela abaixo.
+
+| Nota Original | Desempenho Mínimo (%) para a Nota 5,0 |
+|:-------------:|:------------------------------------------------:|
+| 2,5 | 83,[3]{.periodo}% |
+| 3,0 | 66,[6]{.periodo}% |
+| 3,5 | 50,0% |
+| 4,0 | 33,[3]{.periodo}% |
+| 4,5 | 16,[6]{.periodo}% |
+
+: {tbl-colwidths="[30,70]"}
+
+## Segunda Chamada
+
+Será concedida a avaliação em segunda chamada apenas sob justificativa baseada nos casos previstos pela [Resolução CONSEPE nº 63/2018](https://ufmt.br/curso/cegses/pagina/area-do-estudante/8660) (art. 7º).
+
+## Frequência
+
+A frequência registrada no [Portal Acadêmico da UFMT](https://sistemas.ufmt.br/ufmt.portalsistemas) seguirá rigorosamente o registro de assinaturas feito durante o horário de aula. Como previsto pela [Resolução CONSEPE nº 63/2018](https://ufmt.br/curso/cegses/pagina/area-do-estudante/8660) (art. 15, § 3º), não haverá abono de faltas.
+
