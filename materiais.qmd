@@ -20,13 +20,6 @@ Todos os materiais do curso estão disponíveis em pastas do *Google Drive*, as 
 
 [Abrir no Drive](https://drive.google.com/drive/folders/{{< var drive_listas >}}){.btn .btn-outline-primary target="_blank"}
 
-## <i class="bi bi-bar-chart"></i> Dados
-
-<iframe class="drive-embed" loading="lazy"
-  src="https://drive.google.com/embeddedfolderview?id={{< var drive_dados >}}#list"></iframe>
-
-[Abrir no Drive](https://drive.google.com/drive/folders/{{< var drive_dados >}}){.btn .btn-outline-primary target="_blank"}
-
 ## <i class="bi bi-file-earmark-text"></i> Provas
 
 <iframe class="drive-embed" loading="lazy"
@@ -36,11 +29,3 @@ Todos os materiais do curso estão disponíveis em pastas do *Google Drive*, as 
 
 :::
 
-## Outras Fontes
-
-- [IBGE / Sistema de Contas Nacionais](https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais.html)
-- [IBGE / Banco de Tabelas Estatísticas do IBGE (SIDRA)](https://sidra.ibge.gov.br/acervo)
-- [BCB / Sistema Gerenciador de Séries Temporais (SGS)](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries)
-- [CRAN / R Project](https://cran.r-project.org/)
-- [RStudio](https://posit.co/downloads)
-- [Ipeadata](https://www.ipeadata.gov.br/Default.aspx)

@@ -5,7 +5,7 @@ title: "Programa do Curso"
 ::: {.objetivos}
 
 ::: {.objetivos-img}
-![](images/logo.svg){fig-alt="Retrato de Richard Stone"}
+![](images/logo.svg){fig-alt="Retrato de Gérard Debreu"}
 
 ::: {.legenda}
 Gérard Debreu (1921–2004)
@@ -13,7 +13,7 @@ Gérard Debreu (1921–2004)
 :::
 
 ::: {.objetivos-texto}
-Este curso tem dois objetivos desenvolvidos paralelamente: o primeiro é aprimorar a sustentação de argumentos com fundamentação microeconômica, de modo que o aluno distinga, em uma proposição, hipóteses, resultados e interpretações particulares; o segundo é desenvolver um entendimento tripartite do "núcleo" clássico da Teoria Microeconômica sobre escolhas individuais, transitando com naturalidade entre intuição, representação gráfica e formalismo algébrico.
+Este curso tem dois objetivos desenvolvidos paralelamente: o primeiro é aprimorar a sustentação de argumentos com fundamentação microeconômica, de modo que o aluno distinga, em uma proposição, hipóteses, resultados e interpretações; o segundo é desenvolver um entendimento tripartite do "núcleo" clássico da Teoria Microeconômica sobre escolhas individuais, transitando com naturalidade entre intuição, representação gráfica e formalismo algébrico.
 :::
 
 :::
@@ -22,7 +22,7 @@ Este curso tem dois objetivos desenvolvidos paralelamente: o primeiro é aprimor
 
 ## Estrutura Programática
 
-::: {.callout-note collapse="true" appearance="simple" icon=false title="I. Preferência, Utilidade e Escolha"}
+::: {.callout-note collapse="true" appearance="simple" icon=false title="I.&nbsp;Preferência, Utilidade e Escolha"}
 
 ::: {.refs}
 
@@ -74,7 +74,7 @@ Problema da escolha individual (agente, conjunto de alternativas e escolha "raci
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-Formulação intuitiva do problema do consumidor; restrição orçamentária (representação gráfica e generalizações); formalização do problema do consumidor; representação gráfica da maximização de utilidade e condição de tangência; condições de Karush-Kuhn-Tucker; condições de suficiência e quase-concavidade; interpretação do multiplicador (utilidade marginal da renda); soluções de canto; resolução do problema do consumidor para funções utilidade usuais; generalização para $n$ bens e serviços; problemas de existência e unicidade da solução; função e curva de demanda marshalliana; Lei de Walras e propriedade de homogeneidade; exercícios de estática comparativa; efeitos de mudança de renda (bens normais e inferiores, curva renda-consumo e curva de Engel); efeitos de mudança de preço (curva preço-consumo; bens substitutos e complementos brutos); elasticidades (definições e propriedades); função utilidade indireta e suas propriedades.
+Formulação intuitiva do problema do consumidor; restrição orçamentária (representação gráfica e generalizações); formalização do problema do consumidor; representação gráfica da maximização de utilidade e condição de tangência; solução pelo método dos multiplicadores de Lagrange; condições de suficiência e quase-concavidade; interpretação do multiplicador (utilidade marginal da renda); soluções de canto; resolução do problema do consumidor para funções utilidade usuais; generalização para $n$ bens e serviços; problemas de existência e unicidade da solução; função e curva de demanda marshalliana; homogeneidade; exercícios de estática comparativa; efeitos de mudança de renda (bens normais e inferiores, curva renda-consumo e curva de Engel); efeitos de mudança de preço (curva preço-consumo); elasticidades (definições e propriedades); função utilidade indireta e suas propriedades; identidade de Roy.
 :::
 
 :::
@@ -100,7 +100,7 @@ Formulação intuitiva do problema do consumidor; restrição orçamentária (re
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-Introdução à dualidade da otimização; problema de minimização de dispêndio (formulação e representação gráfica); função dispêndio e suas propriedades; função e curva de demanda compensada; homogeneidade e Lei da Demanda Compensada; lema de Shephard; relações de dualidade entre os problemas de maximização de utilidade e de minimização de dispêndio; identidade de Roy; equação de Slutsky; paradoxo de Giffen; bens substitutos e complementos líquidos; excedente do consumidor, variação compensadora e variação equivalente; axioma fraco da preferência revelada.
+Introdução à dualidade da otimização; formalização do problema de minimização de dispêndio; representação gráfica e condição de tangência; solução pelo método dos multiplicadores de Lagrange; condições de suficiência; função e curva de demanda compensada; homogeneidade; função dispêndio e suas propriedades; lema de Shephard; relações de dualidade entre os problemas de maximização de utilidade e de minimização de dispêndio; equação de Slutsky (efeito substituição e efeito renda; decomposição gráfica); paradoxo de Giffen; excedente do consumidor, variação compensadora, variação equivalente e relação gráfica com curvas de demanda.
 :::
 
 :::
@@ -127,7 +127,7 @@ Introdução à dualidade da otimização; problema de minimização de dispênd
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-xxx
+Risco *versus* incerteza; probabilidades objetivas e subjetivas; paradoxo de São Petersburgo; função utilidade de Bernoulli; Teorema de Utilidade Esperada; maximização de utilidade esperada; hipótese de independência e paradoxo de Allais; atitudes diante do risco (aversão, neutralidade e propensão), concavidade da função utilidade de Bernoulli e desigualdade de Jensen; equivalente certo e prêmio de risco; medidas de Arrow-Pratt de aversão ao risco; demanda por seguros (prêmio justo e cobertura).
 :::
 
 :::
@@ -154,7 +154,7 @@ xxx
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-xxx
+Firma e tecnologia (insumos, produto e restrições técnicas); função de produção e hipóteses usuais (monotonicidade, continuidade e quase-concavidade); cardinalidade da produção (comparação com a função utilidade); produtividade marginal e média; lei dos rendimentos marginais decrescentes; isoquantas e suas propriedades; taxa marginal de substituição técnica; homogeneidade e retornos de escala (crescentes, constantes e decrescentes); homoteticidade; elasticidade de substituição; funções de produção usuais (Cobb-Douglas, proporções fixas, substitutos perfeitos e CES).
 :::
 
 :::
@@ -181,7 +181,7 @@ xxx
 [Conteúdos]{.rotulo}
 
 ::: {.ementa}
-xxx
+Custos econômicos *versus* contábeis; formalização do problema de minimização de custos; análise gráfica da solução; solução pelo método dos multiplicadores de Lagrange; demanda condicional por insumos e função custo; lema de Shephard; propriedades das funções de custo; custo médio e marginal e suas relações gráficas; retornos de escala e economias de escala; curto e longo prazo; custos fixos, variáveis e afundados; não otimalidade do custo de curto prazo; curvas de custo de curto e longo prazo; comportamento da firma e objetivo de maximização de lucros; formalização do problema (escolha do produto *versus* demanda incondicional por insumos); condições de primeira e segunda ordem; existência da solução e retornos de escala; otimização no caso da firma competitiva; oferta de curto prazo e *shutdown*; oferta de longo prazo; função lucro e suas propriedades; lema de Hotelling; excedente do produtor e sua relação com o lucro.
 :::
 
 :::
