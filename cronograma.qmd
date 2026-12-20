@@ -7,7 +7,7 @@ Datas e conteúdos podem ser ajustados ao longo do semestre; eventuais mudanças
 
 ::: {.cronograma}
 
-| # | Data | Tópico | Conteúdo | Leitura |
+| # | Data | Tópico | Conteúdo | Leitura^[\[NS\] Nicholson, Walter e Christopher Snyder. 2026. *Microeconomic Theory: Basic Principles and Extensions*. 13 ed. Mason: Cengage.]$^{,}$^[\[Va\] Varian, Hal R. 2012. *Microeconomia: Uma Abordagem Moderna*. 8 ed. Rio de Janeiro: Elsevier.] |
 |------|---------|-----------------|------------------------------------------------|--------------------|
 | 1 | ? | I. Preferência, Utilidade e Escolha | Problema da escolha individual (agente, conjunto de alternativas e escolha "racional"); conjunto de consumo e cestas de bens; relações de preferência (preferência fraca, preferência estrita e indiferença); axiomas de racionalidade (completude e transitividade); hipóteses adicionais sobre preferências (monotonicidade, continuidade, convexidade fraca e estrita); curvas de indiferença e suas propriedades; taxa marginal de substituição e sua interpretação; convexidade e sua interpretação. | — |
 | 2 | ? | I. Preferência, Utilidade e Escolha | Representação de preferências por uma função utilidade; ordinalidade e transformações monotônicas crescentes; Teorema de Representação de Debreu (1954); caso de preferências lexicográficas; utilidades marginais e sua relação com a taxa marginal de substituição; relação entre propriedades das preferências e da função (monotonicidade e quase-concavidade); estudo de funções utilidade usuais e suas preferências subjacentes (Cobb-Douglas, substitutos perfeitos, complementos perfeitos, quase-linear e CES); generalização para $n$ bens e serviços. | — |
